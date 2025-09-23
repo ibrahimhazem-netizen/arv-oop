@@ -11,6 +11,5 @@ public class Tesla extends Car
         System.out.println("Autopilot activated!");
     }
 
-
 }
 

@@ -10,4 +10,5 @@ public class Toyota extends Car
     {
         System.out.println("Sport mode activated!");
     }
+
 }

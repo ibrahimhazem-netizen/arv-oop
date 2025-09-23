@@ -12,4 +12,5 @@ public class Volvo extends Car
     {
         System.out.println("SafetyFeaturesActivated!");
     }
+
 }
